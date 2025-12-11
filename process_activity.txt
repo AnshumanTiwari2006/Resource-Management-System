@@ -1,0 +1,502 @@
+2025-12-10 02:05:10|STARTED|taskmgr|8906|Process crashed
+2025-12-10 02:10:10|CREATED|outlook|4351|Insufficient memory
+2025-12-10 02:15:10|STARTED|javaw|6644|Task completed successfully
+2025-12-10 02:20:10|CREATED|excel|8551|System terminated process
+2025-12-10 02:25:10|KILLED|svchost|7770|Process started running
+2025-12-10 02:30:10|KILLED|java|2223|Insufficient memory
+2025-12-10 02:35:10|STOPPED|cmd|4144|User created new process
+2025-12-10 02:40:10|KILLED|dwm|9084|Application closed
+2025-12-10 02:45:10|STARTED|word|2622|Process crashed
+2025-12-10 02:50:10|KILLED|acrobat|7152|System terminated process
+2025-12-10 02:55:10|STARTED|services|3597|Task completed successfully
+2025-12-10 03:00:10|STOPPED|calc|6987|Process started running
+2025-12-10 03:05:10|KILLED|javaw|2495|Insufficient memory
+2025-12-10 03:10:10|KILLED|powershell|9491|Process started running
+2025-12-10 03:15:10|STARTED|steam|8418|Insufficient memory
+2025-12-10 03:20:10|STARTED|discord|7045|Insufficient memory
+2025-12-10 03:25:10|STARTED|steam|3046|User requested shutdown
+2025-12-10 03:30:10|CREATED|java|2585|Application closed
+2025-12-10 03:35:10|KILLED|regedit|8042|User created new process
+2025-12-10 03:40:10|STOPPED|explorer|1513|Task completed successfully
+2025-12-10 03:45:10|STOPPED|steam|2018|System terminated process
+2025-12-10 03:50:10|CREATED|excel|7561|Task completed successfully
+2025-12-10 03:55:10|CREATED|svchost|4827|User terminated process
+2025-12-10 04:00:10|STOPPED|spotify|8840|Insufficient memory
+2025-12-10 04:05:10|KILLED|acrobat|9829|Task completed successfully
+2025-12-10 04:10:10|CREATED|photoshop|7190|User created new process
+2025-12-10 04:15:10|KILLED|cmd|2608|Insufficient memory
+2025-12-10 04:20:10|STARTED|spotify|7124|Process started running
+2025-12-10 04:25:10|KILLED|spotify|2271|Process started running
+2025-12-10 04:30:10|STARTED|conhost|1766|User terminated process
+2025-12-10 04:35:10|KILLED|mmc|9631|Process completed normally
+2025-12-10 04:40:10|KILLED|acrobat|7963|Process started running
+2025-12-10 04:45:10|STOPPED|mmc|1360|Process started running
+2025-12-10 04:50:10|STARTED|firefox|6379|Process completed normally
+2025-12-10 04:55:10|CREATED|explorer|3018|System terminated process
+2025-12-10 05:00:10|KILLED|code|8944|User terminated process
+2025-12-10 05:05:10|KILLED|csrss|6353|User terminated process
+2025-12-10 05:10:10|KILLED|chrome|7173|Application closed
+2025-12-10 05:15:10|KILLED|steam|9154|User requested shutdown
+2025-12-10 05:20:10|CREATED|dwm|6857|Process started running
+2025-12-10 05:25:10|STOPPED|chrome|8595|Application closed
+2025-12-10 05:30:10|CREATED|java|5133|User terminated process
+2025-12-10 05:35:10|STOPPED|chrome|1502|Process started running
+2025-12-10 05:40:10|CREATED|explorer|9481|User created new process
+2025-12-10 05:45:10|CREATED|csrss|8621|User terminated process
+2025-12-10 05:50:10|STOPPED|java|2482|Task completed successfully
+2025-12-10 05:55:10|STARTED|teams|1583|System terminated process
+2025-12-10 06:00:10|STOPPED|msedge|5695|User terminated process
+2025-12-10 06:05:10|KILLED|firefox|9266|System terminated process
+2025-12-10 06:10:10|CREATED|firefox|7271|Process completed normally
+2025-12-10 06:15:10|CREATED|dwm|7862|Insufficient memory
+2025-12-10 06:20:10|STOPPED|teams|4843|Process completed normally
+2025-12-10 06:25:10|STOPPED|acrobat|3232|Insufficient memory
+2025-12-10 06:30:10|CREATED|mmc|2834|User terminated process
+2025-12-10 06:35:10|STOPPED|lsass|6459|System terminated process
+2025-12-10 06:40:10|CREATED|smss|1912|User created new process
+2025-12-10 06:45:10|STARTED|firefox|1936|User terminated process
+2025-12-10 06:50:10|STOPPED|lsass|5885|Process completed normally
+2025-12-10 06:55:10|CREATED|photoshop|2895|Process crashed
+2025-12-10 07:00:10|STOPPED|smss|5347|Insufficient memory
+2025-12-10 07:05:10|STARTED|regedit|2867|User created new process
+2025-12-10 07:10:10|STOPPED|mmc|3208|Insufficient memory
+2025-12-10 07:15:10|CREATED|nvidia|6378|Process crashed
+2025-12-10 07:20:10|KILLED|chrome|8456|Application closed
+2025-12-10 07:25:10|STOPPED|msedge|4194|User created new process
+2025-12-10 07:30:10|CREATED|conhost|5587|Task completed successfully
+2025-12-10 07:35:10|KILLED|csrss|5893|Application closed
+2025-12-10 07:40:10|CREATED|regedit|6269|Process started running
+2025-12-10 07:45:10|CREATED|discord|4629|Process crashed
+2025-12-10 07:50:10|KILLED|dwm|6848|System terminated process
+2025-12-10 07:55:10|STARTED|acrobat|1440|Process crashed
+2025-12-10 08:00:10|STOPPED|teams|1795|User created new process
+2025-12-10 08:05:10|CREATED|calc|2524|Process started running
+2025-12-10 08:10:10|STARTED|photoshop|4030|User created new process
+2025-12-10 08:15:10|STOPPED|chrome|9491|Process started running
+2025-12-10 08:20:10|CREATED|csrss|1395|Task completed successfully
+2025-12-10 08:25:10|CREATED|winlogon|6328|Task completed successfully
+2025-12-10 08:30:10|CREATED|acrobat|2110|Process completed normally
+2025-12-10 08:35:10|STARTED|smss|4376|User requested shutdown
+2025-12-10 08:40:10|CREATED|chrome|7229|Task completed successfully
+2025-12-10 08:45:10|KILLED|winword|5778|User terminated process
+2025-12-10 08:50:10|STOPPED|mspaint|1537|User created new process
+2025-12-10 08:55:10|STARTED|spotify|8479|Process started running
+2025-12-10 09:00:10|STOPPED|lsass|4427|Process crashed
+2025-12-10 09:05:10|STOPPED|nvidia|7017|Application closed
+2025-12-10 09:10:10|STARTED|smss|5799|User created new process
+2025-12-10 09:15:10|KILLED|explorer|1255|Process started running
+2025-12-10 09:20:10|CREATED|services|4371|Process completed normally
+2025-12-10 09:25:10|CREATED|javaw|2679|Insufficient memory
+2025-12-10 09:30:10|STOPPED|acrobat|6544|Process completed normally
+2025-12-10 09:35:10|KILLED|acrobat|6611|User requested shutdown
+2025-12-10 09:40:10|KILLED|taskmgr|4120|Process completed normally
+2025-12-10 09:45:10|KILLED|winlogon|4980|Process started running
+2025-12-10 09:50:10|STOPPED|discord|7814|Application closed
+2025-12-10 09:55:10|STARTED|smss|9569|Process started running
+2025-12-10 10:00:10|STARTED|smss|2224|Process started running
+2025-12-10 10:05:10|CREATED|photoshop|7057|Application closed
+2025-12-10 10:10:10|CREATED|csrss|9320|Insufficient memory
+2025-12-10 10:15:10|CREATED|winword|8316|Insufficient memory
+2025-12-10 10:20:10|STOPPED|java|2982|User requested shutdown
+2025-12-10 10:25:10|CREATED|code|3773|Insufficient memory
+2025-12-10 10:30:10|STARTED|code|6103|Process completed normally
+2025-12-10 10:35:10|KILLED|notepad|7658|Process completed normally
+2025-12-10 10:40:10|STOPPED|mmc|6433|Task completed successfully
+2025-12-10 10:45:10|STOPPED|msedge|8682|Process crashed
+2025-12-10 10:50:10|STOPPED|code|8140|User created new process
+2025-12-10 10:55:10|CREATED|winword|6405|Application closed
+2025-12-10 11:00:10|KILLED|outlook|4010|User created new process
+2025-12-10 11:05:10|STARTED|explorer|6208|Process completed normally
+2025-12-10 11:10:10|KILLED|steam|9110|User requested shutdown
+2025-12-10 11:15:10|STARTED|discord|1758|Process completed normally
+2025-12-10 11:20:10|STOPPED|mspaint|1537|Process started running
+2025-12-10 11:25:10|KILLED|spotify|9727|User requested shutdown
+2025-12-10 11:30:10|STARTED|photoshop|9040|Process completed normally
+2025-12-10 11:35:10|STARTED|spotify|5508|User terminated process
+2025-12-10 11:40:10|KILLED|photoshop|8974|System terminated process
+2025-12-10 11:45:10|CREATED|illustrator|8440|User terminated process
+2025-12-10 11:50:10|KILLED|java|3584|Insufficient memory
+2025-12-10 11:55:10|KILLED|photoshop|6736|Process started running
+2025-12-10 12:00:10|STARTED|discord|2228|User requested shutdown
+2025-12-10 12:05:10|STOPPED|steam|2828|User terminated process
+2025-12-10 12:10:10|KILLED|csrss|9208|Task completed successfully
+2025-12-10 12:15:10|KILLED|explorer|7619|Process crashed
+2025-12-10 12:20:10|STOPPED|outlook|5513|Application closed
+2025-12-10 12:25:10|CREATED|winlogon|8466|User terminated process
+2025-12-10 12:30:10|STOPPED|java|2640|Application closed
+2025-12-10 12:35:10|CREATED|teams|8805|Task completed successfully
+2025-12-10 12:40:10|KILLED|csrss|5782|System terminated process
+2025-12-10 12:45:10|STOPPED|services|8820|Application closed
+2025-12-10 12:50:10|STARTED|outlook|7937|User terminated process
+2025-12-10 12:55:10|KILLED|photoshop|2671|System terminated process
+2025-12-10 13:00:10|STOPPED|dwm|8652|Process completed normally
+2025-12-10 13:05:10|STOPPED|javaw|2554|Task completed successfully
+2025-12-10 13:10:10|CREATED|regedit|3611|Task completed successfully
+2025-12-10 13:15:10|STOPPED|dwm|9217|Process crashed
+2025-12-10 13:20:10|STOPPED|dwm|9787|User requested shutdown
+2025-12-10 13:25:10|STOPPED|mmc|5268|User created new process
+2025-12-10 13:30:10|CREATED|smss|5990|System terminated process
+2025-12-10 13:35:10|STARTED|java|6980|User requested shutdown
+2025-12-10 13:40:10|STARTED|code|1141|Process started running
+2025-12-10 13:45:10|STARTED|csrss|1379|Process crashed
+2025-12-10 13:50:10|KILLED|steam|4427|Application closed
+2025-12-10 13:55:10|KILLED|javaw|8640|User terminated process
+2025-12-10 14:00:10|CREATED|discord|3584|User created new process
+2025-12-10 14:05:10|KILLED|calc|8888|Process started running
+2025-12-10 14:10:10|STOPPED|regedit|2883|User requested shutdown
+2025-12-10 14:15:10|KILLED|mmc|1894|User created new process
+2025-12-10 14:20:10|STARTED|discord|3919|Process completed normally
+2025-12-10 14:25:10|STOPPED|teams|3379|Process started running
+2025-12-10 14:30:10|STARTED|javaw|8678|System terminated process
+2025-12-10 14:35:10|STOPPED|spotify|5277|Process crashed
+2025-12-10 14:40:10|STOPPED|javaw|8576|System terminated process
+2025-12-10 14:45:10|STOPPED|mspaint|6948|Process started running
+2025-12-10 14:50:10|STOPPED|illustrator|4285|Process crashed
+2025-12-10 14:55:10|STOPPED|services|8728|Task completed successfully
+2025-12-10 15:00:10|STARTED|discord|5150|Process crashed
+2025-12-10 15:05:10|CREATED|mmc|9524|User requested shutdown
+2025-12-10 15:10:10|CREATED|acrobat|6087|Process crashed
+2025-12-10 15:15:10|STARTED|msedge|5686|Insufficient memory
+2025-12-10 15:20:10|STOPPED|word|7032|Process completed normally
+2025-12-10 15:25:10|KILLED|csrss|5508|User created new process
+2025-12-10 15:30:10|KILLED|outlook|4031|Process crashed
+2025-12-10 15:35:10|STOPPED|calc|8311|User requested shutdown
+2025-12-10 15:40:10|STARTED|illustrator|4582|User requested shutdown
+2025-12-10 15:45:10|STARTED|java|8019|Process crashed
+2025-12-10 15:50:10|STARTED|chrome|1483|Process completed normally
+2025-12-10 15:55:10|STARTED|calc|2725|Application closed
+2025-12-10 16:00:10|STOPPED|services|4458|User created new process
+2025-12-10 16:05:10|CREATED|spotify|5507|Task completed successfully
+2025-12-10 16:10:10|KILLED|javaw|8557|User requested shutdown
+2025-12-10 16:15:10|CREATED|winword|7943|System terminated process
+2025-12-10 16:20:10|STARTED|mspaint|3820|Process started running
+2025-12-10 16:25:10|STOPPED|notepad|3588|System terminated process
+2025-12-10 16:30:10|STARTED|calc|6485|Insufficient memory
+2025-12-10 16:35:10|STOPPED|acrobat|1687|Process started running
+2025-12-10 16:40:10|CREATED|conhost|7988|User requested shutdown
+2025-12-10 16:45:10|STARTED|conhost|2526|User created new process
+2025-12-10 16:50:10|STARTED|acrobat|4187|Process completed normally
+2025-12-10 16:55:10|CREATED|explorer|5892|Process started running
+2025-12-10 17:00:10|KILLED|winlogon|2331|User requested shutdown
+2025-12-10 17:05:10|KILLED|mmc|1866|Process started running
+2025-12-10 17:10:10|KILLED|conhost|1329|User terminated process
+2025-12-10 17:15:10|STARTED|chrome|1391|User created new process
+2025-12-10 17:20:10|KILLED|powershell|7058|Application closed
+2025-12-10 17:25:10|STARTED|chrome|5449|Application closed
+2025-12-10 17:30:10|CREATED|msedge|7062|Task completed successfully
+2025-12-10 17:35:10|STARTED|taskmgr|3785|Process completed normally
+2025-12-10 17:40:10|CREATED|java|8720|Process completed normally
+2025-12-10 17:45:10|STOPPED|taskmgr|6091|Application closed
+2025-12-10 17:50:10|KILLED|discord|9763|System terminated process
+2025-12-10 17:55:10|STARTED|winword|7554|Task completed successfully
+2025-12-10 18:00:10|STARTED|notepad|1374|Process crashed
+2025-12-10 18:05:10|KILLED|acrobat|9448|User terminated process
+2025-12-10 18:10:10|KILLED|lsass|5641|User created new process
+2025-12-10 18:15:10|CREATED|conhost|3891|Process crashed
+2025-12-10 18:20:10|STARTED|code|6917|Task completed successfully
+2025-12-10 18:25:10|CREATED|teams|2241|Task completed successfully
+2025-12-10 18:30:10|STOPPED|mspaint|5376|Insufficient memory
+2025-12-10 18:35:10|STOPPED|firefox|5381|Application closed
+2025-12-10 18:40:10|KILLED|illustrator|5254|Task completed successfully
+2025-12-10 18:45:10|KILLED|dwm|3222|Process started running
+2025-12-10 18:50:10|STARTED|svchost|9128|System terminated process
+2025-12-10 18:55:10|KILLED|java|5055|Task completed successfully
+2025-12-10 19:00:10|STARTED|calc|2752|User created new process
+2025-12-10 19:05:10|KILLED|conhost|3073|System terminated process
+2025-12-10 19:10:10|STARTED|teams|8291|Process crashed
+2025-12-10 19:15:10|STOPPED|outlook|8890|Insufficient memory
+2025-12-10 19:20:10|CREATED|taskmgr|6061|Task completed successfully
+2025-12-10 19:25:10|STOPPED|csrss|8913|Application closed
+2025-12-10 19:30:10|KILLED|firefox|3304|Insufficient memory
+2025-12-10 19:35:10|STOPPED|winlogon|3110|Insufficient memory
+2025-12-10 19:40:10|STARTED|chrome|2140|User created new process
+2025-12-10 19:45:10|CREATED|lsass|8070|Process crashed
+2025-12-10 19:50:10|KILLED|dwm|2168|Application closed
+2025-12-10 19:55:10|STOPPED|mspaint|5933|Process crashed
+2025-12-10 20:00:10|KILLED|powershell|5423|Process crashed
+2025-12-10 20:05:10|STARTED|explorer|8563|Insufficient memory
+2025-12-10 20:10:10|STOPPED|steam|4867|Process started running
+2025-12-10 20:15:10|KILLED|calc|7959|Insufficient memory
+2025-12-10 20:20:10|STOPPED|cmd|8246|Application closed
+2025-12-10 20:25:10|STOPPED|excel|3230|User requested shutdown
+2025-12-10 20:30:10|CREATED|mmc|1347|Application closed
+2025-12-10 20:35:10|STARTED|spotify|1132|User requested shutdown
+2025-12-10 20:40:10|STARTED|java|9273|System terminated process
+2025-12-10 20:45:10|STOPPED|services|1200|Process completed normally
+2025-12-10 20:50:10|STOPPED|word|6767|Process crashed
+2025-12-10 20:55:10|KILLED|msedge|8468|Process crashed
+2025-12-10 21:00:10|STOPPED|mspaint|1617|Task completed successfully
+2025-12-10 21:05:10|STOPPED|spotify|3299|User created new process
+2025-12-10 21:10:10|STOPPED|svchost|6057|User requested shutdown
+2025-12-10 21:15:10|STARTED|photoshop|4257|Application closed
+2025-12-10 21:20:10|STARTED|explorer|7998|Process started running
+2025-12-10 21:25:10|STOPPED|mmc|9990|User requested shutdown
+2025-12-10 21:30:10|CREATED|teams|9872|System terminated process
+2025-12-10 21:35:10|KILLED|mspaint|6443|Task completed successfully
+2025-12-10 21:40:10|STARTED|spotify|3881|Insufficient memory
+2025-12-10 21:45:10|STARTED|taskmgr|6778|Application closed
+2025-12-10 21:50:10|STARTED|discord|7709|System terminated process
+2025-12-10 21:55:10|KILLED|discord|5369|User terminated process
+2025-12-10 22:00:10|STOPPED|conhost|3898|Process started running
+2025-12-10 22:05:10|STARTED|mspaint|9831|Task completed successfully
+2025-12-10 22:10:10|STOPPED|javaw|4920|User terminated process
+2025-12-10 22:15:10|KILLED|powershell|9550|Process crashed
+2025-12-10 22:20:10|STARTED|code|1586|User terminated process
+2025-12-10 22:25:10|KILLED|mspaint|3447|Insufficient memory
+2025-12-10 22:30:10|CREATED|lsass|9315|Application closed
+2025-12-10 22:35:10|KILLED|illustrator|3920|Process completed normally
+2025-12-10 22:40:10|STOPPED|svchost|3346|Task completed successfully
+2025-12-10 22:45:10|STOPPED|teams|6737|Application closed
+2025-12-10 22:50:10|STARTED|dwm|2693|System terminated process
+2025-12-10 22:55:10|KILLED|nvidia|6481|System terminated process
+2025-12-10 23:00:10|STARTED|nvidia|3897|Process completed normally
+2025-12-10 23:05:10|KILLED|powershell|8469|System terminated process
+2025-12-10 23:10:10|KILLED|excel|8104|Process started running
+2025-12-10 23:15:10|STOPPED|lsass|6610|User terminated process
+2025-12-10 23:20:10|STOPPED|cmd|6472|Process crashed
+2025-12-10 23:25:10|STARTED|csrss|1654|System terminated process
+2025-12-10 23:30:10|CREATED|msedge|3883|Process started running
+2025-12-10 23:35:10|CREATED|outlook|2186|Process completed normally
+2025-12-10 23:40:10|KILLED|chrome|1209|System terminated process
+2025-12-10 23:45:10|CREATED|lsass|8730|Process crashed
+2025-12-10 23:50:10|STOPPED|outlook|8623|Application closed
+2025-12-10 23:55:10|CREATED|calc|1394|User terminated process
+2025-12-11 00:00:10|CREATED|java|3394|Task completed successfully
+2025-12-11 00:05:10|STOPPED|java|4418|User terminated process
+2025-12-11 00:10:10|CREATED|regedit|6588|User created new process
+2025-12-11 00:15:10|STOPPED|services|7291|User terminated process
+2025-12-11 00:20:10|STARTED|mspaint|5198|Process completed normally
+2025-12-11 00:25:10|STOPPED|chrome|4576|User requested shutdown
+2025-12-11 00:30:10|KILLED|regedit|8620|Insufficient memory
+2025-12-11 00:35:10|STARTED|explorer|7709|User created new process
+2025-12-11 00:40:10|STARTED|winword|5020|System terminated process
+2025-12-11 00:45:10|KILLED|spotify|5211|Process completed normally
+2025-12-11 00:50:10|STARTED|smss|8038|User created new process
+2025-12-11 00:55:10|STARTED|illustrator|3937|Task completed successfully
+2025-12-11 01:00:10|STOPPED|powershell|2492|User terminated process
+2025-12-11 01:05:10|STOPPED|chrome|5612|Application closed
+2025-12-11 01:10:10|KILLED|nvidia|2707|User created new process
+2025-12-11 01:15:10|CREATED|acrobat|4383|Process crashed
+2025-12-11 01:20:10|KILLED|illustrator|2040|Process started running
+2025-12-11 01:25:10|KILLED|calc|3027|Process crashed
+2025-12-11 01:30:10|STARTED|msedge|2652|System terminated process
+2025-12-11 01:35:10|CREATED|code|2392|Insufficient memory
+2025-12-11 01:40:10|STOPPED|conhost|5144|Process started running
+2025-12-11 01:45:10|KILLED|discord|9137|User created new process
+2025-12-11 01:50:10|STARTED|mspaint|2745|Task completed successfully
+2025-12-11 01:55:10|STARTED|mmc|8932|Process completed normally
+2025-12-11 02:00:10|CREATED|discord|6156|Task completed successfully
+2025-12-11 02:05:10|STARTED|winword|4359|User requested shutdown
+2025-12-11 02:10:10|KILLED|msedge|4498|Task completed successfully
+2025-12-11 02:15:10|STOPPED|nvidia|7908|Process started running
+2025-12-11 02:20:10|KILLED|winlogon|3061|User requested shutdown
+2025-12-11 02:25:10|STARTED|code|9397|User terminated process
+2025-12-11 02:30:10|KILLED|cmd|4009|User requested shutdown
+2025-12-11 02:35:10|CREATED|spotify|6488|User terminated process
+2025-12-11 02:40:10|CREATED|outlook|3595|Task completed successfully
+2025-12-11 02:45:10|STARTED|lsass|9539|Process completed normally
+2025-12-11 02:50:10|STARTED|winlogon|8389|Process crashed
+2025-12-11 02:55:10|STARTED|java|5288|Application closed
+2025-12-11 03:00:10|CREATED|regedit|6367|Insufficient memory
+2025-12-11 03:05:10|CREATED|firefox|2714|User created new process
+2025-12-11 03:10:10|KILLED|photoshop|5135|User created new process
+2025-12-11 03:15:10|CREATED|mspaint|6294|System terminated process
+2025-12-11 03:20:10|STARTED|teams|9402|User requested shutdown
+2025-12-11 03:25:10|KILLED|msedge|5811|Insufficient memory
+2025-12-11 03:30:10|STARTED|services|2368|User terminated process
+2025-12-11 03:35:10|CREATED|photoshop|3529|User terminated process
+2025-12-11 03:40:10|CREATED|calc|7723|Application closed
+2025-12-11 03:45:10|STOPPED|regedit|3845|Process completed normally
+2025-12-11 03:50:10|CREATED|calc|3496|Process started running
+2025-12-11 03:55:10|KILLED|excel|2355|User terminated process
+2025-12-11 04:00:10|STOPPED|smss|1724|Task completed successfully
+2025-12-11 04:05:10|STOPPED|cmd|2082|Process completed normally
+2025-12-11 04:10:10|STOPPED|mspaint|8839|Application closed
+2025-12-11 04:15:10|CREATED|mmc|4467|User terminated process
+2025-12-11 04:20:10|KILLED|smss|8092|Insufficient memory
+2025-12-11 04:25:10|STOPPED|mspaint|5810|Process started running
+2025-12-11 04:30:10|STARTED|nvidia|7294|Task completed successfully
+2025-12-11 04:35:10|STARTED|acrobat|3947|User requested shutdown
+2025-12-11 04:40:10|CREATED|conhost|4517|Application closed
+2025-12-11 04:45:10|STARTED|chrome|4221|Insufficient memory
+2025-12-11 04:50:10|KILLED|acrobat|1326|Application closed
+2025-12-11 04:55:10|KILLED|firefox|7666|Process completed normally
+2025-12-11 05:00:10|KILLED|code|5894|Task completed successfully
+2025-12-11 05:05:10|STOPPED|powershell|3349|User requested shutdown
+2025-12-11 05:10:10|CREATED|winword|3503|User terminated process
+2025-12-11 05:15:10|STOPPED|services|5226|Application closed
+2025-12-11 05:20:10|CREATED|taskmgr|7361|User created new process
+2025-12-11 05:25:10|KILLED|acrobat|2904|Application closed
+2025-12-11 05:30:10|KILLED|acrobat|1802|System terminated process
+2025-12-11 05:35:10|KILLED|illustrator|9202|Process crashed
+2025-12-11 05:40:10|KILLED|code|2477|User created new process
+2025-12-11 05:45:10|KILLED|steam|7505|Application closed
+2025-12-11 05:50:10|STOPPED|calc|7111|Application closed
+2025-12-11 05:55:10|KILLED|lsass|6699|Task completed successfully
+2025-12-11 06:00:10|CREATED|csrss|1932|Process started running
+2025-12-11 06:05:10|CREATED|discord|8967|Process completed normally
+2025-12-11 06:10:10|KILLED|conhost|3366|User terminated process
+2025-12-11 06:15:10|CREATED|word|2278|System terminated process
+2025-12-11 06:20:10|KILLED|word|6454|User terminated process
+2025-12-11 06:25:10|STOPPED|chrome|7371|System terminated process
+2025-12-11 06:30:10|STARTED|mmc|5321|Process completed normally
+2025-12-11 06:35:10|CREATED|acrobat|1203|User created new process
+2025-12-11 06:40:10|STARTED|discord|3827|Process started running
+2025-12-11 06:45:10|STOPPED|regedit|9182|Process started running
+2025-12-11 06:50:10|CREATED|msedge|8902|Insufficient memory
+2025-12-11 06:55:10|STARTED|discord|6667|Process crashed
+2025-12-11 07:00:10|KILLED|mspaint|8820|Process started running
+2025-12-11 07:05:10|STARTED|mmc|3943|Application closed
+2025-12-11 07:10:10|STARTED|firefox|9008|Task completed successfully
+2025-12-11 07:15:10|CREATED|chrome|6982|User terminated process
+2025-12-11 07:20:10|CREATED|mmc|8913|Process started running
+2025-12-11 07:25:10|STOPPED|dwm|3944|User requested shutdown
+2025-12-11 07:30:10|STOPPED|notepad|2551|Process crashed
+2025-12-11 07:35:10|STARTED|javaw|3645|Process completed normally
+2025-12-11 07:40:10|CREATED|teams|5643|User terminated process
+2025-12-11 07:45:10|CREATED|acrobat|5449|Insufficient memory
+2025-12-11 07:50:10|STARTED|acrobat|4963|Process completed normally
+2025-12-11 07:55:10|CREATED|taskmgr|9680|Task completed successfully
+2025-12-11 08:00:10|KILLED|winlogon|2275|Insufficient memory
+2025-12-11 08:05:10|KILLED|mmc|6162|Application closed
+2025-12-11 08:10:10|CREATED|dwm|6988|System terminated process
+2025-12-11 08:15:10|STOPPED|winlogon|2976|Process started running
+2025-12-11 08:20:10|STOPPED|mspaint|2664|Task completed successfully
+2025-12-11 08:25:10|KILLED|regedit|1604|Process crashed
+2025-12-11 08:30:10|STARTED|cmd|6363|Task completed successfully
+2025-12-11 08:35:10|STOPPED|excel|1733|System terminated process
+2025-12-11 08:40:10|STARTED|mmc|4924|Process started running
+2025-12-11 08:45:10|STOPPED|outlook|2928|User terminated process
+2025-12-11 08:50:10|STARTED|notepad|3633|Process crashed
+2025-12-11 08:55:10|KILLED|winword|1095|Process crashed
+2025-12-11 09:00:10|KILLED|explorer|8686|User terminated process
+2025-12-11 09:05:10|STOPPED|photoshop|9454|Process crashed
+2025-12-11 09:10:10|CREATED|teams|6174|User created new process
+2025-12-11 09:15:10|CREATED|notepad|6376|Process completed normally
+2025-12-11 09:20:10|STOPPED|notepad|1568|User created new process
+2025-12-11 09:25:10|CREATED|javaw|5982|User created new process
+2025-12-11 09:30:10|CREATED|mmc|3259|Process crashed
+2025-12-11 09:35:10|STOPPED|lsass|4119|Task completed successfully
+2025-12-11 09:40:10|STARTED|powershell|3473|System terminated process
+2025-12-11 09:45:10|STARTED|nvidia|3913|Application closed
+2025-12-11 09:50:10|STARTED|mmc|5479|Task completed successfully
+2025-12-11 09:55:10|CREATED|chrome|5294|Process crashed
+2025-12-11 10:00:10|STOPPED|photoshop|7795|Application closed
+2025-12-11 10:05:10|KILLED|smss|9903|Process crashed
+2025-12-11 10:10:10|STARTED|spotify|7580|Insufficient memory
+2025-12-11 10:15:10|CREATED|conhost|1869|User requested shutdown
+2025-12-11 10:20:10|CREATED|msedge|2973|Application closed
+2025-12-11 10:25:10|STARTED|nvidia|1417|Process started running
+2025-12-11 10:30:10|CREATED|steam|1378|Process started running
+2025-12-11 10:35:10|STOPPED|code|8643|System terminated process
+2025-12-11 10:40:10|STARTED|dwm|5609|System terminated process
+2025-12-11 10:45:10|KILLED|mmc|4152|Application closed
+2025-12-11 10:50:10|STARTED|winword|1602|Application closed
+2025-12-11 10:55:10|CREATED|lsass|5122|Insufficient memory
+2025-12-11 11:00:10|CREATED|conhost|4271|Process started running
+2025-12-11 11:05:10|KILLED|csrss|2868|User requested shutdown
+2025-12-11 11:10:10|STOPPED|powershell|4828|User terminated process
+2025-12-11 11:15:10|STOPPED|winword|2771|User terminated process
+2025-12-11 11:20:10|STARTED|discord|3031|System terminated process
+2025-12-11 11:25:10|CREATED|photoshop|4541|Application closed
+2025-12-11 11:30:10|KILLED|excel|2128|Application closed
+2025-12-11 11:35:10|CREATED|winword|9021|Process crashed
+2025-12-11 11:40:10|CREATED|chrome|7754|Task completed successfully
+2025-12-11 11:45:10|KILLED|notepad|8677|Process crashed
+2025-12-11 11:50:10|STARTED|java|9560|System terminated process
+2025-12-11 11:55:10|CREATED|conhost|5385|System terminated process
+2025-12-11 12:00:10|STARTED|discord|4400|Process started running
+2025-12-11 12:05:10|KILLED|calc|5146|Application closed
+2025-12-11 12:10:10|CREATED|mmc|5195|Process started running
+2025-12-11 12:15:10|STARTED|illustrator|7512|User terminated process
+2025-12-11 12:20:10|KILLED|javaw|6898|Insufficient memory
+2025-12-11 12:25:10|STOPPED|msedge|2703|Insufficient memory
+2025-12-11 12:30:10|STARTED|services|7906|Insufficient memory
+2025-12-11 12:35:10|KILLED|mmc|1051|Insufficient memory
+2025-12-11 12:40:10|STARTED|dwm|4153|User created new process
+2025-12-11 12:45:10|STARTED|excel|1003|System terminated process
+2025-12-11 12:50:10|STARTED|lsass|5022|User requested shutdown
+2025-12-11 12:55:10|STARTED|notepad|9648|Insufficient memory
+2025-12-11 13:00:10|CREATED|svchost|5492|User created new process
+2025-12-11 13:05:10|STARTED|winlogon|6167|Process started running
+2025-12-11 13:10:10|STARTED|firefox|5335|Insufficient memory
+2025-12-11 13:15:10|CREATED|conhost|3723|Process crashed
+2025-12-11 13:20:10|STOPPED|msedge|6188|User terminated process
+2025-12-11 13:25:10|STOPPED|msedge|1651|User created new process
+2025-12-11 13:30:10|CREATED|notepad|4013|User terminated process
+2025-12-11 13:35:10|STARTED|chrome|6353|Application closed
+2025-12-11 13:40:10|KILLED|outlook|6715|User created new process
+2025-12-11 13:45:10|STOPPED|code|3576|Process crashed
+2025-12-11 13:50:10|KILLED|photoshop|6185|User terminated process
+2025-12-11 13:55:10|CREATED|firefox|5445|User requested shutdown
+2025-12-11 14:00:10|STOPPED|word|4767|Process started running
+2025-12-11 14:05:10|CREATED|teams|1647|Insufficient memory
+2025-12-11 14:10:10|STARTED|photoshop|1092|User created new process
+2025-12-11 14:15:10|STOPPED|java|8375|Task completed successfully
+2025-12-11 14:20:10|STOPPED|lsass|8491|Process crashed
+2025-12-11 14:25:10|STARTED|chrome|9040|User terminated process
+2025-12-11 14:30:10|KILLED|firefox|8710|User requested shutdown
+2025-12-11 14:35:10|STOPPED|java|9199|User terminated process
+2025-12-11 14:40:10|STOPPED|csrss|2646|Process started running
+2025-12-11 14:45:10|KILLED|word|1739|Insufficient memory
+2025-12-11 14:50:10|STOPPED|services|2848|Process crashed
+2025-12-11 14:55:10|STOPPED|firefox|6134|Process completed normally
+2025-12-11 15:00:10|STARTED|dwm|6680|User terminated process
+2025-12-11 15:05:10|STARTED|taskmgr|9353|User created new process
+2025-12-11 15:10:10|KILLED|explorer|6258|User requested shutdown
+2025-12-11 15:15:10|STOPPED|acrobat|5075|Process started running
+2025-12-11 15:20:10|KILLED|mmc|9795|Task completed successfully
+2025-12-11 15:25:10|STARTED|java|3955|Process completed normally
+2025-12-11 15:30:10|KILLED|notepad|8788|Task completed successfully
+2025-12-11 15:35:10|STOPPED|word|4457|Insufficient memory
+2025-12-11 15:40:10|CREATED|spotify|9319|Process crashed
+2025-12-11 15:45:10|KILLED|spotify|6192|Process crashed
+2025-12-11 15:50:10|CREATED|excel|9927|User created new process
+2025-12-11 15:55:10|STOPPED|conhost|3623|User terminated process
+2025-12-11 16:00:10|KILLED|explorer|2604|User created new process
+2025-12-11 16:05:10|KILLED|winword|2298|Process started running
+2025-12-11 16:10:10|KILLED|taskmgr|2460|Process completed normally
+2025-12-11 16:15:10|STOPPED|outlook|8325|Insufficient memory
+2025-12-11 16:20:10|STOPPED|regedit|9995|User requested shutdown
+2025-12-11 16:25:10|CREATED|word|6529|User terminated process
+2025-12-11 16:30:10|STARTED|dwm|9611|Insufficient memory
+2025-12-11 16:35:10|STARTED|mmc|1388|User created new process
+2025-12-11 16:40:10|STARTED|smss|5012|Process started running
+2025-12-11 16:45:10|STOPPED|conhost|8766|System terminated process
+2025-12-11 16:50:10|KILLED|services|4557|User requested shutdown
+2025-12-11 16:55:10|STOPPED|calc|9390|Process completed normally
+2025-12-11 17:00:10|KILLED|java|4552|System terminated process
+2025-12-11 17:05:10|KILLED|firefox|1000|Process crashed
+2025-12-11 17:10:10|STOPPED|winword|9449|Application closed
+2025-12-11 17:15:10|STOPPED|taskmgr|9985|Process completed normally
+2025-12-11 17:20:10|CREATED|acrobat|9943|Process crashed
+2025-12-11 17:25:10|STARTED|services|5617|Process crashed
+2025-12-11 17:30:10|STARTED|photoshop|8010|Application closed
+2025-12-11 17:35:10|STARTED|svchost|1855|User requested shutdown
+2025-12-11 17:40:10|STARTED|teams|5594|Process crashed
+2025-12-11 17:45:10|STARTED|outlook|4832|Application closed
+2025-12-11 17:50:10|KILLED|excel|4838|Process started running
+2025-12-11 17:55:10|CREATED|javaw|1481|User terminated process
+2025-12-11 18:00:10|KILLED|winword|4154|User created new process
+2025-12-11 18:05:10|CREATED|msedge|8672|Insufficient memory
+2025-12-11 18:10:10|KILLED|code|1015|Insufficient memory
+2025-12-11 18:15:10|STARTED|teams|5486|Process completed normally
+2025-12-11 18:20:10|STOPPED|javaw|1838|Application closed
+2025-12-11 18:25:10|CREATED|javaw|7319|Insufficient memory
+2025-12-11 18:30:10|STOPPED|powershell|2629|Insufficient memory
+2025-12-11 18:35:10|STARTED|powershell|6239|User terminated process
+2025-12-11 18:40:10|STOPPED|notepad|3320|Process completed normally
+2025-12-11 18:45:10|STOPPED|code|6046|User requested shutdown
+2025-12-11 18:50:10|KILLED|powershell|5976|Process completed normally
+2025-12-11 18:55:10|KILLED|taskmgr|2029|User terminated process
+2025-12-11 19:00:10|CREATED|regedit|2615|User created new process
+2025-12-11 19:05:10|STARTED|mmc|5031|User requested shutdown
+2025-12-11 19:10:10|KILLED|conhost|6698|Task completed successfully
+2025-12-11 19:15:10|STOPPED|services|4272|Process started running
+2025-12-11 19:20:10|CREATED|services|5229|Task completed successfully
+2025-12-11 19:25:10|STOPPED|powershell|8433|Process crashed
+2025-12-11 19:30:10|STARTED|smss|4154|Application closed
+2025-12-11 19:35:10|STARTED|discord|2657|Application closed
+2025-12-11 19:40:10|STARTED|mmc|9762|System terminated process
+2025-12-11 19:51:32|KILLED|Perplexity|12232|User terminated process
+2025-12-11 19:51:39|KILLED|Perplexity|5736|User terminated process
